@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Future Tech IEEE Project Center</title>
+
+<!-- GOOGLE FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* BODY BACKGROUND */
+body{
+    background: url('https://images.unsplash.com/photo-1518770660439-4636190af475') no-repeat center center/cover;
+    min-height:100vh;
+    color:white;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:700;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00c6ff;
+}
+
+/* SLIDER */
+.slider{
+    position:relative;
+    height:500px;
+    overflow:hidden;
+}
+
+/* SLIDE */
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    opacity:0;
+    transition:opacity 1s ease-in-out;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+/* Overlay */
+.slide::before{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+    top:0;
+    left:0;
+}
+
+/* Slide Active */
+.slide.active{
+    opacity:1;
+}
+
+/* Slide Background Images */
+.slide:nth-child(1){
+    background:url('https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0') no-repeat center center/cover;
+}
+
+.slide:nth-child(2){
+    background:url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d') no-repeat center center/cover;
+}
+
+.slide:nth-child(3){
+    background:url('https://images.unsplash.com/photo-1555949963-aa79dcee981c') no-repeat center center/cover;
+}
+
+/* Slide Content */
+.content{
+    position:relative;
+    z-index:1;
+}
+
+.content h1{
+    font-size:40px;
+    margin-bottom:15px;
+    animation:fadeUp 1s ease;
+}
+
+.content p{
+    font-size:20px;
+}
+
+/* HOME SECTION */
+.home-content{
+    background:rgba(0,0,0,0.7);
+    margin:50px auto;
+    padding:40px;
+    width:80%;
+    border-radius:12px;
+    text-align:center;
+    backdrop-filter: blur(8px);
+}
+
+.home-content h2{
+    margin-bottom:20px;
+    color:#00c6ff;
+}
+
+/* FOOTER */
+footer{
+    background:rgba(0,0,0,0.8);
+    text-align:center;
+    padding:20px;
+}
+
+/* WHATSAPP BUTTON */
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25d366;
+    color:white;
+    font-size:25px;
+    padding:15px;
+    border-radius:50%;
+    text-decoration:none;
+    box-shadow:0 4px 10px rgba(0,0,0,0.4);
+    transition:0.3s;
+}
+
+.whatsapp:hover{
+    transform:scale(1.1);
+}
+
+/* ANIMATION */
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+    }
+
+    .content h1{
+        font-size:26px;
+    }
+
+    .home-content{
+        width:95%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">Future Tech</div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- SLIDER -->
+<section class="slider">
+
+    <div class="slide active">
+        <div class="content">
+            <h1>Ph.D & IEEE Final Year Projects</h1>
+            <p>Latest 2026 Research Topics</p>
+        </div>
+    </div>
+
+    <div class="slide">
+        <div class="content">
+            <h1>AI | IoT | Embedded | VLSI</h1>
+            <p>Complete Implementation Support</p>
+        </div>
+    </div>
+
+    <div class="slide">
+        <div class="content">
+            <h1>IEEE Paper Writing</h1>
+            <p>Journal Publication Guidance</p>
+        </div>
+    </div>
+
+</section>
+
+<!-- HOME CONTENT -->
+<section class="home-content">
+    <h2>Welcome to Future Tech IEEE Project Center</h2>
+    <p>
+        We provide complete project guidance for Ph.D, M.E, and B.E students
+        with real-time implementation and IEEE standard documentation.
+    </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Future Tech IEEE Project Center | All Rights Reserved</p>
+</footer>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/919876543210" class="whatsapp" target="_blank">💬</a>
+
+<!-- JAVASCRIPT -->
+<script>
+let slides = document.querySelectorAll(".slide");
+let index = 0;
+
+function showSlides(){
+    slides.forEach(slide => slide.classList.remove("active"));
+    index++;
+    if(index >= slides.length){
+        index = 0;
+    }
+    slides[index].classList.add("active");
+}
+
+setInterval(showSlides, 4000);
+</script>
+
+</body>
+</html>

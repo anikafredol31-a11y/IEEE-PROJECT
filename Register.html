@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register - Future Tech IEEE Project Center</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* BODY BACKGROUND */
+body{
+    background: url('https://images.unsplash.com/photo-1518770660439-4636190af475') no-repeat center center/cover;
+    min-height:100vh;
+    color:white;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:700;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00c6ff;
+}
+
+/* FORM SECTION */
+.form-section{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.form-section h2{
+    font-size:36px;
+    margin-bottom:30px;
+    color:#00c6ff;
+}
+
+/* FORM BOX */
+.form-box{
+    background:rgba(0,0,0,0.7);
+    backdrop-filter: blur(10px);
+    padding:40px;
+    width:40%;
+    margin:0 auto;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* INPUTS */
+form input, form select{
+    width:100%;
+    padding:12px;
+    margin:12px 0;
+    border:none;
+    border-radius:8px;
+    outline:none;
+    font-size:15px;
+}
+
+/* BUTTON */
+form button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#00c6ff;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+form button:hover{
+    background:#004aad;
+}
+
+/* FOOTER */
+footer{
+    background:rgba(0,0,0,0.8);
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+    }
+
+    .form-box{
+        width:90%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">Future Tech</div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#">Register</a></li>
+    </ul>
+</nav>
+
+<!-- FORM SECTION -->
+<section class="form-section">
+
+<h2>Project Registration</h2>
+
+<div class="form-box">
+<form onsubmit="return validateForm()">
+
+<input type="text" id="name" placeholder="Your Name">
+<input type="email" id="email" placeholder="Email">
+<input type="text" id="phone" placeholder="Phone Number">
+
+<select id="course">
+<option value="">Select Course</option>
+<option>Ph.D</option>
+<option>M.E</option>
+<option>B.E</option>
+</select>
+
+<button type="submit">Submit</button>
+
+</form>
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+© 2026 Future Tech IEEE Project Center | All Rights Reserved
+</footer>
+
+<!-- JAVASCRIPT VALIDATION -->
+<script>
+
+function validateForm(){
+
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let phone = document.getElementById("phone").value;
+    let course = document.getElementById("course").value;
+
+    if(name === ""){
+        alert("Please enter your name");
+        return false;
+    }
+
+    if(email === ""){
+        alert("Please enter your email");
+        return false;
+    }
+
+    if(phone.length !== 10){
+        alert("Enter valid 10 digit phone number");
+        return false;
+    }
+
+    if(course === ""){
+        alert("Please select your course");
+        return false;
+    }
+
+    alert("Registration Successful!");
+    return true;
+}
+
+</script>
+
+</body>
+</html>

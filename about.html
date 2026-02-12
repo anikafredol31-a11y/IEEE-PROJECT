@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About - Future Tech IEEE Project Center</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* BODY BACKGROUND */
+body{
+    background: url('https://images.unsplash.com/photo-1518770660439-4636190af475') no-repeat center center/cover;
+    min-height:100vh;
+    color:white;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:700;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00c6ff;
+}
+
+/* ABOUT SECTION */
+.container{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.container h2{
+    font-size:36px;
+    margin-bottom:30px;
+    color:#00c6ff;
+}
+
+/* ABOUT CARD */
+.about-card{
+    background:rgba(0,0,0,0.7);
+    backdrop-filter: blur(10px);
+    padding:40px;
+    width:80%;
+    margin:0 auto;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.4);
+    line-height:1.8;
+    transition:0.4s;
+}
+
+.about-card:hover{
+    transform:translateY(-8px);
+    background:rgba(0,74,173,0.8);
+}
+
+/* FEATURES SECTION */
+.features{
+    margin-top:40px;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.feature-box{
+    background:rgba(0,0,0,0.7);
+    backdrop-filter: blur(10px);
+    padding:25px;
+    width:250px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.feature-box:hover{
+    transform:translateY(-8px);
+    background:rgba(0,74,173,0.8);
+}
+
+/* FOOTER */
+footer{
+    background:rgba(0,0,0,0.8);
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+    }
+
+    .about-card{
+        width:95%;
+    }
+
+    .features{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">Future Tech</div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="contact.html">Register</a></li>
+    </ul>
+</nav>
+
+<!-- ABOUT SECTION -->
+<section class="container">
+
+<h2>About Our Project Center</h2>
+
+<div class="about-card">
+    <p>
+        Future Tech IEEE Project Center is a professional research and project development organization
+        dedicated to supporting Ph.D, M.E, and B.E students.
+    </p>
+    <br>
+    <p>
+        We provide high-quality IEEE research guidance, real-time implementation support,
+        journal publication assistance, and complete documentation.
+    </p>
+    <br>
+    <p>
+        Our experienced mentors and industry experts ensure every student achieves academic success
+        with practical and innovative project solutions.
+    </p>
+</div>
+
+<!-- FEATURES -->
+<div class="features">
+
+    <div class="feature-box">
+        <h3>Experienced Mentors</h3>
+        <p>Guidance from qualified researchers and industry professionals.</p>
+    </div>
+
+    <div class="feature-box">
+        <h3>IEEE Standards</h3>
+        <p>Projects developed with proper IEEE documentation format.</p>
+    </div>
+
+    <div class="feature-box">
+        <h3>Complete Support</h3>
+        <p>From topic selection to final submission and demo support.</p>
+    </div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+© 2026 Future Tech IEEE Project Center | All Rights Reserved
+</footer>
+
+</body>
+</html>
